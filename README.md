@@ -32,4 +32,8 @@
 - 插画来自 [Word Atlas](https://github.com/designfuchen/word-atlas)（Word Atlas contributors，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，有修改）和 [Fluent Emoji](https://github.com/microsoft/fluentui-emoji)（Microsoft，MIT）。
 - 照片来自维基共享资源，作者与授权见 [image_credits.csv](image_credits.csv)。
 
-转载或改编请保留以上署名。
+## License
+
+本卡组采用 [CC BY-NC 4.0](LICENSE) 协议：可以自由使用、修改和分享，但要注明作者 **amemiya02** 和本仓库链接、说明是否改过，并且不得用于商业目的。
+
+以上协议不包括「署名」一节列出的词形、音标、插画、emoji 和照片，它们仍按各自原来的授权使用。
