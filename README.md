@@ -2,19 +2,19 @@
 
 给中文母语者的德语卡组，零基础可用，按 CEFR 从 A1 到 C1 分组。
 
-- **[下载 German-Vocabulary.apkg](https://github.com/amemiya02/anki-german-deck/releases/latest/download/German-Vocabulary.apkg)**（205 MB）：7,142 词，都有音标、发音、例句（含发音和译文）和中文释义，3,077 个词有配图。
+- **[下载 German-Vocabulary.apkg](https://github.com/amemiya02/anki-german-deck/releases/latest/download/German-Vocabulary.apkg)**（204 MB）：7,142 词，都有音标、发音、例句（含发音和译文）和中文释义，3,077 个词有配图。
 - **[下载 German-Grammar.apkg](https://github.com/amemiya02/anki-german-deck/releases/latest/download/German-Grammar.apkg)**（31 MB）：115 个单元，从字母发音讲起，每个单元先讲解、再练习。
 
 | 等级 | 词汇 | 词汇卡片 | 语法单元 | 语法卡片 |
 |---|---:|---:|---:|---:|
-| A1 | 790 | 2,104 | 29 | 537 |
-| A2 | 780 | 1,992 | 25 | 468 |
-| B1 | 2,030 | 5,017 | 25 | 465 |
-| B2 | 1,980 | 3,200 | 20 | 384 |
+| A1 | 790 | 1,317 | 29 | 537 |
+| A2 | 780 | 1,212 | 25 | 468 |
+| B1 | 2,030 | 2,987 | 25 | 465 |
+| B2 | 1,980 | 2,438 | 20 | 384 |
 | C1 | 1,562 | 1,801 | 16 | 290 |
-| 合计 | 7,142 | 14,114 | 115 | 2,144 |
+| 合计 | 7,142 | 9,755 | 115 | 2,144 |
 
-词汇卡有四种：识义、填词、冠词（der / die / das）、不规则变化。
+词汇卡有三种：识义、冠词（der / die / das）、不规则变化。
 
 ## 使用
 
